@@ -1,4 +1,4 @@
-# Sistema de Gestión y Análisis de Kits de Robótica - Jujuy
+# 🤖 Sistema de Gestión y Análisis de Kits de Robótica - Jujuy
 
 Proyecto integral de ingeniería de datos y visualización desarrollado para gestionar, registrar y analizar territorialmente la distribución de kits de robótica educativa en establecimientos escolares de la provincia de Jujuy.
 
@@ -26,6 +26,5 @@ Proyecto integral de ingeniería de datos y visualización desarrollado para ges
 
 1. Clonar o descargar este repositorio en la computadora.
 2. Ingresar a la carpeta `docker/`, duplicar el archivo `.env.example` y renombrar la copia como `.env`.
-3. Abrir una terminal dentro de la carpeta `docker/` y levantar los servicios:
-   ```bash
-   docker compose up -d --build
+3. Abrir una terminal dentro de la carpeta `docker/` y ejecutar `docker compose up -d --build`.
+4. Abrir el navegador e ingresar a `http://localhost:8501` *(Usuario de prueba: `empleado` / Contraseña: `1234`)*.
